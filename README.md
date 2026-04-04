@@ -45,10 +45,13 @@ plt.plot(t,c)
 plt.subplot(3,1,3)      
 plt.plot(t,s)
 ```
+
 Output Waveform
+
 <img width="699" height="508" alt="Screenshot 2026-03-27 082825" src="https://github.com/user-attachments/assets/859c1b57-92f1-4491-b371-2f42f2997eb2" />
 
 Tabular Column
+<img width="1637" height="1532" alt="image" src="https://github.com/user-attachments/assets/9fe8caec-249e-451d-b3a8-74525c9f9a3a" />
 
 Result
 
